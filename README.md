@@ -2,7 +2,7 @@
 
 A phone-first daily practice game for two AWS AI certifications, laid out as a metro map of seven lines.
 
-**Play:** https://elcronos.github.io/seven-lines/
+**Play:** https://elcronos.github.io/aws_cert/
 
 ## Tracks
 
